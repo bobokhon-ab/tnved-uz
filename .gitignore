@@ -1,0 +1,26 @@
+.idea
+**/__pycache__/
+logs
+qdrant_storage
+.env
+
+chat_history.csv
+analysis.ipynb
+# data and derived files: never commit
+data/
+processed/
+
+# local environment and OS files
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+*.log
+log.txt
+.claude/settings.local.json
+
+# paper drafts (private until posted)
+paper/
+
+# research outputs
+runs/
+release/
