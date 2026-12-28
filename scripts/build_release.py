@@ -238,7 +238,9 @@ def write_predictions(out_dir: Path) -> int:
                 n += 1
         for name in ("config.json", "metrics.json"):
             if (src / name).exists():
-                shutil.copy(src / name, dst / name)
+                # drop the local project path (e.g. index folders in the v1 config)
+                text = (src / name).read_text(encoding="utf-8").replace(str(ROOT) + "/", "")
+                (dst / name).write_text(text, encoding="utf-8")
     return n
 
 
@@ -544,27 +546,29 @@ configs:
     path: data/test.jsonl
 - config_name: rewrites
   data_files:
-  - split: all
+  - split: train
     path: data/rewrites.jsonl
 - config_name: excluded
   data_files:
-  - split: all
+  - split: train
     path: data/excluded.jsonl
 - config_name: codes_2022
   data_files:
-  - split: all
+  - split: train
     path: reference/codes.jsonl
 - config_name: notes_2022
   data_files:
-  - split: all
+  - split: train
     path: reference/notes.jsonl
 - config_name: explanations_index_2022
   data_files:
-  - split: all
+  - split: train
     path: reference/explanations_index.jsonl
 ---
 
 # TN VED Uzbekistan: goods descriptions with 10-digit codes
+
+Code: https://github.com/bobokhon-ab/tnved-uz (MIT).
 
 Free-text goods descriptions in Russian, each labeled with a 10-digit TN VED code
 of the Republic of Uzbekistan (code list version 2022).
