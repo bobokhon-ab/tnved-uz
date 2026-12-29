@@ -67,7 +67,7 @@ Tests: `research/tests/test_v1_offline.py` (no network).
 
 ## Data notes for the owner
 
-- Fixed on 2026-12-23, before all test runs: `processed/reference/notes.csv` (also used by `research/common/reference.py`) had chapter notes that ran on into the code table. The builder now cuts them (`scripts/build_reference.py`). The v1 rebuild also cuts them itself.
+- Fixed on 2026-12-23, before all test runs: `processed/reference/notes.csv` (also used by `research/common/reference.py`) had chapter notes that ran on into the code table. The PDF parser now cuts them (`scripts/parse_nomenclature_pdf.py`). The v1 rebuild also cuts them itself.
 
 ## Fixes and measured runs (2026-12-23)
 
