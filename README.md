@@ -2,7 +2,7 @@
 
 Code for the paper of the same name: the evaluation framework, the v2 system, the baselines and the rebuild of the earlier deployed system (v1).
 
-- Paper: TODO arXiv link
+- Paper: arXiv preprint (link to follow)
 - Dataset: https://huggingface.co/datasets/bobokhon/tnved-uz (CC BY 4.0)
 - Earlier report (v1): https://doi.org/10.36227/techrxiv.177204920.00108470/v1
 
@@ -87,4 +87,5 @@ Most tests need the dataset files in `processed/` (step 2 above). Tests that nee
 
 ## Citation
 
-TODO: add the BibTeX of the arXiv paper.
+The arXiv link and BibTeX will be added here when the paper is posted. Until then, please cite
+Bobokhon Abdurakhmanov, "Valid Codes and Leaky Evaluations: LLM Customs Classification at the National Level" (preprint).

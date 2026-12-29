@@ -48,8 +48,8 @@ OUT = ROOT / "release"
 DATA_FILES = ["dev", "correction", "test", "excluded", "rewrites"]
 REF_FILES = ["codes", "notes"]
 # Owner decision 26 Dec 2026 (late): explanation texts are NOT released. They match the EAEU Explanatory
-# Notes (EEC Board Recommendation No. 21 of 7 Nov 2017), which build on the WCO Explanatory Notes; the WCO
-# claims rights over these texts. The release has an index without texts and points to the EEC source.
+# Notes (EEC Board Recommendation No. 21 of 7 Nov 2017), and we have no licence to redistribute them.
+# The release has an index without texts and points to the EEC source.
 EXPL_INDEX = "explanations_index"
 # columns that hold free text (privacy check)
 TEXT_COLS = {"text", "rewrite_text", "original_text"}
@@ -667,12 +667,13 @@ Data: Creative Commons Attribution 4.0 International (CC BY 4.0).
 The code list and notes are official documents of the 2022 nomenclature of Uzbekistan.
 The explanation texts are not included. They match the Explanatory Notes to the Unified Commodity
 Nomenclature of the EAEU (Recommendation of the EEC Board No. 21 of 7 November 2017, as amended;
-https://eec.eaeunion.org/comission/department/catr/psn/), which build on the WCO Explanatory Notes.
+https://eec.eaeunion.org/comission/department/catr/psn/). We have no licence to redistribute these texts.
 `reference/explanations_index.*` lists their level, key, name and length only; get the texts from the EEC.
 
 ## Citation
 
-TODO: add the paper citation after posting.
+The arXiv link and BibTeX will be added here when the paper is posted. Until then, please cite
+Bobokhon Abdurakhmanov, "Valid Codes and Leaky Evaluations: LLM Customs Classification at the National Level" (preprint).
 
 ## Checksums
 
